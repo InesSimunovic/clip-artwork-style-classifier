@@ -1,0 +1,11 @@
+torch
+torchvision
+open_clip_torch
+datasets
+scikit-learn
+matplotlib
+tqdm
+pillow
+gradio
+joblib
+numpy
